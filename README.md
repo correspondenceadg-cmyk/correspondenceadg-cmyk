@@ -9,9 +9,9 @@ verify twice, read the label, and don't ship what you can't explain.
 
 ## Selected work
 
-- **[MissBullets](https://github.com/correspondenceadg-cmyk/MissBullets)** — Android
-  spam-call blocker and safety companion. Kotlin + Jetpack Compose: on-device call
-  screening, a live caller-ID overlay, and a community-driven spam database.
+- **MissBullets** *(private repo, walkthrough on request)* — Android spam-call blocker
+  and safety companion. Kotlin + Jetpack Compose: on-device call screening, a live
+  caller-ID overlay, and a community-driven spam database.
 - **[RedAffair](https://github.com/correspondenceadg-cmyk/RedAffair)** — text-based
   detective game in Python, with a procedural case generator that builds playable
   cases and lets players write their own.
