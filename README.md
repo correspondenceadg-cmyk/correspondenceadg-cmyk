@@ -1,6 +1,6 @@
 # Dean — Software Engineer
 
-Backend, Android, and security.
+Android, backend, and security.
 Kotlin · Go · TypeScript · Python · Java
 
 I came to software from a pharmacology lab, so I still keep the lab habits:
@@ -8,6 +8,9 @@ verify twice, read the label, and don't ship what you can't explain.
 
 ## Selected work
 
+- **[MissBullets](https://github.com/correspondenceadg-cmyk/MissBullets)** — Android
+  spam-call blocker and safety companion. Kotlin + Jetpack Compose: on-device call
+  screening, a live caller-ID overlay, and a community-driven spam database.
 - **[RedAffair](https://github.com/correspondenceadg-cmyk/RedAffair)** — text-based
   detective game in Python, with a procedural case generator that builds playable
   cases and lets players write their own.
