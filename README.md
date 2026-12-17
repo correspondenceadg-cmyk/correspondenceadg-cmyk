@@ -1,8 +1,8 @@
 # Dean — Software Engineer
 
-[Portfolio](https://correspondenceadg-cmyk.github.io/) · 
-Android, backend, and security.
-Kotlin · Go · TypeScript · Python · Java
+[Portfolio](https://correspondenceadg-cmyk.github.io/)
+
+Android, backend, and security — Kotlin · Go · TypeScript · Python · Java
 
 I came to software from a pharmacology lab, so I still keep the lab habits:
 verify twice, read the label, and don't ship what you can't explain.
