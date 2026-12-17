@@ -1,19 +1,26 @@
-## Hi there 👋
+# Dean — Software Engineer
 
-My name is Dean. I also go by Myla, Pauline, or Terry. I am a 32 year old senior developer who's projects speak for themselves. For the majority of my life, I have not been employed in tech or by a tech company. I've always stuck to freelance work and gigs I get through word of mouth. Before I was a programmer, I was a pharmacologist, but I’ve been engaged with the broader technological world the entire time. I retained my old lab habits: check it twice, read the label, don’t put anything in you that you don’t understand and can't control. Don't make attempts at things that could be dangerous if you don't fully understand the danger or the solution to whatever problems that may cause, as well as implementation of that solution.
+Backend, Android, and security.
+Kotlin · Go · TypeScript · Python · Java
 
-I've been building websites, doing full-stack work both front-end and backend. I have experience as a Red Team security auditor and pentester. I am fluent in many programming languages such as SQL & PSQL, Typescript, Java, JavaScript, HTML, CSS, Kotlin, Go, Markdown, YAML,and I'm teaching myself Rust currently.
+I came to software from a pharmacology lab, so I still keep the lab habits:
+verify twice, read the label, and don't ship what you can't explain.
 
-Everything I know is largely self-taught, inasmuch as self-taught means just not formally trained. I am a passionate and experienced developer trying to finally plant my feet firmly in the employment of a company to which I can dedicate a great amount of time skill, and effort.
+## Selected work
 
-I have a strong understanding of the base fundamentals, and truly, that's what carries me through all of my projects and makes me competent enough to be able to be confident enough that I can react to a situation as it develops even if that situation is entirely new to me.
+- **[RedAffair](https://github.com/correspondenceadg-cmyk/RedAffair)** — text-based
+  detective game in Python, with a procedural case generator that builds playable
+  cases and lets players write their own.
+- **[Xochi](https://github.com/correspondenceadg-cmyk/Xochi)** — trip-scoped safety
+  check-in. A monorepo: Go backend, TypeScript PWA, native Kotlin Android app.
+- **[Toci](https://github.com/correspondenceadg-cmyk/Toci)** — forensic-grade Android
+  wipe. Sanitizes at the storage-controller level and reads the device back to
+  verify the command took effect, instead of trusting a factory reset.
+- **[Luvd1s](https://github.com/correspondenceadg-cmyk/Luvd1s)** — full-stack Java CRM:
+  Spring Boot REST API, Vaadin frontend, PostgreSQL.
+  [Live demo](https://luvd1s.onrender.com) (login `admin` / `admin123`).
+- **[Git-With-The-Wind](https://github.com/correspondenceadg-cmyk/Git-With-The-Wind)** —
+  serverless multiplayer heist game: GitHub Issues are the database, GitHub Actions
+  are the backend.
 
-[![GitHub Roast score card](https://ghfind.com/api/card/mini/correspondenceadg-cmyk)](https://ghfind.com/u/correspondenceadg-cmyk?ref=badge)
-
-
-<a href="https://gitscore.live/correspondenceadg-cmyk">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/correspondenceadg-cmyk?style=card&theme=dark" />
-    <img src="https://gitscore.live/api/badge/correspondenceadg-cmyk?style=card" alt="GitScore for correspondenceadg-cmyk" />
-  </picture>
-</a>
+Open to full-time and contract work. Currently learning Rust.
